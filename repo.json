@@ -1,0 +1,91 @@
+{
+  "repo": "ThinkPad-S-L-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "ThinkPad S L",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for ThinkPad S L (10 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "thinkpad"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/ThinkPad/S & L/L14 Gen 1",
+      "slug": "thinkpad-l14-gen-1-efi",
+      "title_en": "ThinkPad L14 Gen 1",
+      "folder": "ThinkPad-L14-Gen-1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/S & L/L460",
+      "slug": "thinkpad-l460-efi",
+      "title_en": "ThinkPad L460",
+      "folder": "ThinkPad-L460",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/S & L/L490",
+      "slug": "thinkpad-l490-efi",
+      "title_en": "ThinkPad L490",
+      "folder": "ThinkPad-L490",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/S & L/L590",
+      "slug": "thinkpad-l590-efi",
+      "title_en": "ThinkPad L590",
+      "folder": "ThinkPad-L590",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/S & L/S1 Yoga 12",
+      "slug": "thinkpad-s1-yoga-12-efi",
+      "title_en": "ThinkPad S1 Yoga 12",
+      "folder": "ThinkPad-S1-Yoga-12",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/S & L/S2 2nd Gen",
+      "slug": "thinkpad-s2-2nd-gen-efi",
+      "title_en": "ThinkPad S2 2nd Gen",
+      "folder": "ThinkPad-S2-2nd-Gen",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/S & L/S2 3rd Gen - L380 - L380 Yoga",
+      "slug": "thinkpad-s2-3rd-gen-l380-yoga-efi",
+      "title_en": "ThinkPad S2 3rd Gen - L380 - L380 Yoga",
+      "folder": "ThinkPad-S2-3rd-Gen-L380-L380-Yoga",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/S & L/S2 4th Gen - L390",
+      "slug": "thinkpad-s2-4th-gen-l390-efi",
+      "title_en": "ThinkPad S2 4th Gen - L390",
+      "folder": "ThinkPad-S2-4th-Gen-L390",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/S & L/S2 5th Gen - L13 - L13 Yoga",
+      "slug": "thinkpad-s2-5th-gen-l13-yoga-efi",
+      "title_en": "ThinkPad S2 5th Gen - L13 - L13 Yoga",
+      "folder": "ThinkPad-S2-5th-Gen-L13-L13-Yoga",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/ThinkPad/S & L/S5",
+      "slug": "thinkpad-s5-efi",
+      "title_en": "ThinkPad S5",
+      "folder": "ThinkPad-S5",
+      "version": "1.0.8"
+    }
+  ]
+}
