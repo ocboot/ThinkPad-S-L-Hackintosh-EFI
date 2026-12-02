@@ -17,16 +17,16 @@
 
 ## Supported Models
 
-- **ThinkPad L14 Gen 1** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-L14-Gen-1-EFI.7z) · [Details](https://ocboot.com/thinkpad-l14-gen-1-efi/)
-- **ThinkPad L460** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-L460-EFI.7z) · [Details](https://ocboot.com/thinkpad-l460-efi/)
-- **ThinkPad L490** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-L490-EFI.7z) · [Details](https://ocboot.com/thinkpad-l490-efi/)
-- **ThinkPad L590** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-L590-EFI.7z) · [Details](https://ocboot.com/thinkpad-l590-efi/)
-- **ThinkPad S1 Yoga 12** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-S1-Yoga-12-EFI.7z) · [Details](https://ocboot.com/thinkpad-s1-yoga-12-efi/)
-- **ThinkPad S2 2nd Gen** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-S2-2nd-Gen-EFI.7z) · [Details](https://ocboot.com/thinkpad-s2-2nd-gen-efi/)
-- **ThinkPad S2 3rd Gen - L380 - L380 Yoga** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-S2-3rd-Gen-L380-L380-Yoga-EFI.7z) · [Details](https://ocboot.com/thinkpad-s2-3rd-gen-l380-yoga-efi/)
-- **ThinkPad S2 4th Gen - L390** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-S2-4th-Gen-L390-EFI.7z) · [Details](https://ocboot.com/thinkpad-s2-4th-gen-l390-efi/)
-- **ThinkPad S2 5th Gen - L13 - L13 Yoga** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-S2-5th-Gen-L13-L13-Yoga-EFI.7z) · [Details](https://ocboot.com/thinkpad-s2-5th-gen-l13-yoga-efi/)
-- **ThinkPad S5** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-S5-EFI.7z) · [Details](https://ocboot.com/thinkpad-s5-efi/)
+- **ThinkPad L14 Gen 1** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-L14-Gen-1-EFI.7z) · [Details](https://ocboot.com/thinkpad-l14-gen-1-hackintosh-efi/)
+- **ThinkPad L460** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-L460-EFI.7z) · [Details](https://ocboot.com/thinkpad-l460-hackintosh-efi/)
+- **ThinkPad L490** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-L490-EFI.7z) · [Details](https://ocboot.com/thinkpad-l490-hackintosh-efi/)
+- **ThinkPad L590** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-L590-EFI.7z) · [Details](https://ocboot.com/thinkpad-l590-hackintosh-efi/)
+- **ThinkPad S1 Yoga 12** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-S1-Yoga-12-EFI.7z) · [Details](https://ocboot.com/thinkpad-s1-yoga-12-hackintosh-efi/)
+- **ThinkPad S2 2nd Gen** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-S2-2nd-Gen-EFI.7z) · [Details](https://ocboot.com/thinkpad-s2-2nd-gen-hackintosh-efi/)
+- **ThinkPad S2 3rd Gen - L380 - L380 Yoga** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-S2-3rd-Gen-L380-L380-Yoga-EFI.7z) · [Details](https://ocboot.com/thinkpad-s2-3rd-gen-l380-yoga-hackintosh-efi/)
+- **ThinkPad S2 4th Gen - L390** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-S2-4th-Gen-L390-EFI.7z) · [Details](https://ocboot.com/thinkpad-s2-4th-gen-l390-hackintosh-efi/)
+- **ThinkPad S2 5th Gen - L13 - L13 Yoga** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-S2-5th-Gen-L13-L13-Yoga-EFI.7z) · [Details](https://ocboot.com/thinkpad-s2-5th-gen-l13-yoga-hackintosh-efi/)
+- **ThinkPad S5** — [EFI Download](https://github.com/ocboot/ThinkPad-S-L-Hackintosh-EFI/releases/download/latest/ThinkPad-S5-EFI.7z) · [Details](https://ocboot.com/thinkpad-s5-hackintosh-efi/)
 
 ## Installation Guide
 
